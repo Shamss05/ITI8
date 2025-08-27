@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ITI8", "ITI8\ITI8.csproj", "{77396888-FE6C-47CB-BFF9-A5D0D6389795}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{77396888-FE6C-47CB-BFF9-A5D0D6389795}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77396888-FE6C-47CB-BFF9-A5D0D6389795}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77396888-FE6C-47CB-BFF9-A5D0D6389795}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77396888-FE6C-47CB-BFF9-A5D0D6389795}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {09AA81FE-D75F-47A0-BFA4-EB8183A8A777}
+	EndGlobalSection
+EndGlobal
